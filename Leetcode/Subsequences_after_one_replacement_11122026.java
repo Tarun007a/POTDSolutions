@@ -1,5 +1,3 @@
-package Leetcode;
-
 // leetcode - 3983
 // tc - O(n+m), sc - O(n)
 class Solution {
